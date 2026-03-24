@@ -1,0 +1,2 @@
+# coterrace-claude-agent
+CoTerrace Slack内でClaudeエージェントとして動かすためのリポジトリ
